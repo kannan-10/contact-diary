@@ -28,6 +28,4 @@ File Handling
 
 
 
-🙌 A
-Kannan
-Learning Python & building simple automation apps 🚀
+🙌 
